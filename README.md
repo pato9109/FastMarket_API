@@ -1,26 +1,18 @@
-# 🛒 FastMarket API
+# 🛒 FastMarket API - Gestión de Inventario
 
-Esta es una API profesional desarrollada con **FastAPI** para la gestión de inventarios de un supermercado. El sistema permite realizar operaciones **CRUD** completas y persiste los datos en una base de datos **PostgreSQL**.
+API profesional desarrollada con **FastAPI** y **PostgreSQL** para la gestión de inventario de un supermercado.
 
-## 🚀 Tecnologías Utilizadas
-* **Backend:** FastAPI
-* **Base de Datos:** PostgreSQL 17
-* **ORM:** SQLAlchemy
-* **Servidor:** Uvicorn
+## 🚀 Características Principales
+* **Seguridad Robusta**: Implementación de autenticación **JWT (JSON Web Tokens)** para proteger rutas críticas.
+* **Base de Datos**: Integración con PostgreSQL utilizando **SQLAlchemy ORM**.
+* **Validación de Datos**: Uso de esquemas de **Pydantic** para asegurar la integridad de la información.
+* **Documentación Automática**: Swagger UI integrada para pruebas rápidas de endpoints.
 
-## ✨ Características
-- **Sincronización Automática:** El sistema crea las tablas en la base de datos al iniciar el servidor.
-- **Documentación Interactiva:** Incluye Swagger UI para probar los endpoints en tiempo real.
-- **Operaciones CRUD:**
-  - `GET /`: Verificación de conexión.
-  - `POST /products/`: Crear nuevos productos (ej. Manzana Roja).
-  - `GET /products/`: Listar inventario completo.
+## 🛠️ Tecnologías utilizadas
+* Python 3.x
+* FastAPI
+* PostgreSQL & SQLAlchemy
+* Jose (JWT) & Passlib (Bcrypt)
 
-## 🛠️ Instalación y Uso
-1. Clonar el repositorio.
-2. Crear un entorno virtual: `python -m venv env`.
-3. Instalar dependencias: `pip install -r requirements.txt`.
-4. Ejecutar la API: `uvicorn main:app --reload`.
-
----
-Desarrollado con ❤️ por Paula.
+## 🔒 Seguridad
+Las rutas de creación (`POST /products/`) están protegidas. Se requiere un **Access Token** obtenido mediante el login para realizar cambios en el inventario.

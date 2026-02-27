@@ -1,5 +1,14 @@
+# Entorno virtual (La carpeta pesada que no debe ir a GitHub)
 env/
+evn/
 __pycache__/
 *.pyc
-.pytest_cache/
-.DS_Store
+
+# Secretos y Configuración (¡Lo más importante!)
+.env
+utils.py  # Solo si pusiste tu SECRET_KEY real directamente ahí
+database.py # Si tiene tu contraseña real de PostgreSQL
+
+# Archivos de base de datos local (si usas SQLite de prueba)
+*.sqlite3
+*.db
